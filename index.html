@@ -571,6 +571,24 @@ footer{
 .honey-faq-list details p{margin:.65rem 0 0;font-size:1rem;line-height:1.65;color:var(--text-mid);}
 .honey-faq-note{margin-top:1.2rem;font-size:.9rem;color:var(--text-mid);}
 [hidden]{display:none!important;}
+
+/* Catalog */
+.catalog-intro{max-width:680px;color:var(--text-muted);}
+.catalog-jump{display:flex;gap:.55rem;flex-wrap:wrap;margin:1.3rem 0 2rem;}
+.catalog-jump a{padding:.42rem .78rem;background:var(--gold-pale);border:1px solid var(--border-strong);color:var(--text-dark);text-decoration:none;font-weight:700;font-size:.8rem;}
+.catalog-jump a:hover,.catalog-jump a:focus-visible{background:var(--black);color:var(--cream);}
+#products .catalog-group{margin:0 0 2.7rem;padding:0;scroll-margin-top:85px;}
+.catalog-group>h3{font:600 1.65rem 'Playfair Display',serif;color:var(--text-dark);margin:0 0 .85rem;}
+.catalog-group .products-grid{margin-top:0;gap:1.35rem;}
+.catalog-group .product-card{display:flex;flex-direction:column;scroll-margin-top:85px;}
+.catalog-group .product-body{display:flex;flex:1;flex-direction:column;}
+.catalog-group .product-footer{margin-top:auto;}
+.catalog-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--gold-pale);border-bottom:1px solid var(--border);}
+.catalog-secondary,.catalog-market-note a{color:var(--text-dark);font-weight:700;text-underline-offset:.18em;}
+.catalog-market-note{color:var(--text-muted);font-size:.9rem;}
+@media(max-width:580px){.catalog-group .products-grid{gap:1rem;}.catalog-group .product-body{padding:1.25rem;}}
+
+.catalog-photo--portrait{object-fit:contain;background:#f2eee6;}
 </style>
 <link rel="stylesheet" href="brand.css?v=20261012-contact">
 </head>
@@ -690,16 +708,162 @@ footer{
     <span class="section-tag">&#x2726; &nbsp; Handcrafted goods</span>
     <h2 class="section-title">From the <em>Apiary</em><br>to your door</h2>
     <div class="gold-rule"><div class="gold-rule-line"></div><div class="gold-rule-dot"></div></div>
-    <p style="max-width:620px;color:var(--text-muted);margin-bottom:0.5rem;">Shop our Woodbridge honey, gift sets and beeswax candles on Etsy. For balms and other small-batch goods, find us at a market or ask what’s available.</p>
-    <div class="products-grid"><div class="product-card"><div class="product-img"><div class="label-fallback" aria-hidden="true"><span>AIMEE’S APIARY</span><strong>VIRGINIA HONEY</strong></div><img src="images/products/honey-label.jpg" alt="Virginia Honey – Aimee’s Apiary label artwork placeholder" loading="lazy" width="320" height="270" onerror="this.style.display='none'"></div><div class="product-body"><p class="product-cat">Honey</p><h3 class="product-name">Virginia Honey</h3><p class="product-desc">Raw honey from our Woodbridge backyard hives in 8 oz, 12 oz and 16 oz squeeze bears. Flavor and color vary naturally by season.</p><div class="product-footer"><a href="https://www.etsy.com/listing/4603140456/" target="_blank" rel="noopener noreferrer" class="product-btn">Shop the 12 oz bear &#8599;</a></div></div></div>
-<div class="product-card" id="paw-putty"><div class="product-img"><div class="label-fallback" aria-hidden="true"><span>AIMEE’S APIARY</span><strong>PAW PUTTY</strong></div><img src="images/products/paw-putty-label.jpg" alt="Paw Putty – Aimee’s Apiary label artwork placeholder" loading="lazy" width="320" height="270" onerror="this.style.display='none'"></div><div class="product-body"><p class="product-cat">Pet Care</p><h3 class="product-name">Paw Putty</h3><p class="product-desc">Unscented beeswax balm developed for routine care of clean, dry, intact paw pads. External use only; discourage licking.</p><div class="product-footer"><a href="#contact" class="product-btn">Ask about availability</a></div></div></div>
-<div class="product-card" id="lip-balm"><div class="product-img"><div class="label-fallback" aria-hidden="true"><span>AIMEE’S APIARY</span><strong>LIP BALM</strong></div><img src="images/products/lip-balm-label.jpg" alt="Beeswax Lip Balm – Aimee’s Apiary label artwork placeholder" loading="lazy" width="320" height="270" onerror="this.style.display='none'"></div><div class="product-body"><p class="product-cat">Personal Care</p><h3 class="product-name">Beeswax Lip Balm</h3><p class="product-desc">An unscented lip balm made with just coconut oil, beeswax, shea butter and jojoba oil.</p><div class="product-footer"><a href="#contact" class="product-btn">Ask about availability</a></div></div></div>
-<div class="product-card" id="beard-balm"><div class="product-img"><div class="label-fallback" aria-hidden="true"><span>AIMEE’S APIARY</span><strong>BEARD BALM</strong></div><img src="images/products/beard-balm-label.jpg" alt="Beard Balm – Aimee’s Apiary label artwork placeholder" loading="lazy" width="320" height="270" onerror="this.style.display='none'"></div><div class="product-body"><p class="product-cat">Personal Care</p><h3 class="product-name">Beard Balm</h3><p class="product-desc">An unscented, small-batch beard conditioner with beeswax, shea butter and botanical oils.</p><div class="product-footer"><a href="#contact" class="product-btn">Ask about availability</a></div></div></div>
-<div class="product-card" id="board-butter"><div class="product-img"><div class="label-fallback" aria-hidden="true"><span>AIMEE’S APIARY</span><strong>BOARD BUTTER</strong></div><img src="images/products/board-butter-label.jpg" alt="Board Butter – Aimee’s Apiary label artwork placeholder" loading="lazy" width="320" height="270" onerror="this.style.display='none'"></div><div class="product-body"><p class="product-cat">Home & Kitchen</p><h3 class="product-name">Board Butter</h3><p class="product-desc">A beeswax and food-grade mineral oil conditioner for suitable unfinished wooden cutting boards and utensils.</p><div class="product-footer"><a href="#contact" class="product-btn">Ask about availability</a></div></div></div>
-<div class="product-card"><div class="product-body"><p class="product-cat">Candles</p><h3 class="product-name">Hand-Poured Beeswax Candles</h3><p class="product-desc">I hand-pour beeswax candles in small batches, from beehive skeps and honey bears to pinecones and honeycomb towers.</p><div class="product-footer"><a href="https://www.etsy.com/listing/4621762350/" target="_blank" rel="noopener noreferrer" class="product-btn">See the pinecone candle &#8599;</a></div></div></div>
-<div class="product-card"><div class="product-body"><p class="product-cat">Honey gifts</p><h3 class="product-name">Bear Family</h3><p class="product-desc">Three sizes of our Virginia honey together: one 8 oz, one 12 oz and one 16 oz bear. A gift to share or a pantry trio to enjoy.</p><div class="product-footer"><a href="https://www.etsy.com/listing/4603838682/" target="_blank" rel="noopener noreferrer" class="product-btn">View gift set &#8599;</a></div></div></div>
-<div class="product-card"><div class="product-body"><p class="product-cat">Honey gifts</p><h3 class="product-name">Bear Buddies</h3><p class="product-desc">Two 12 oz bears filled with raw honey from our backyard hives. Give one away and keep one for your own kitchen.</p><div class="product-footer"><a href="https://www.etsy.com/listing/4603834518/" target="_blank" rel="noopener noreferrer" class="product-btn">View the two-pack &#8599;</a></div></div></div></div><div style="text-align:center;margin-top:3rem;">
-      <a href="https://www.etsy.com/shop/AimeesApiary" target="_blank" class="btn-gold">View Full Shop on Etsy &#8599;</a>
+    <p class="catalog-intro">We tend our bees and harvest our honey in our Woodbridge backyard. Here’s what we make, from honey gift sets and hand-poured candles to small-batch balms and kitchen care. See Etsy for current online availability, prices, and shipping, or visit us at a market. Props shown are not included.</p>
+    <nav class="catalog-jump" aria-label="Product categories"><a href="#honey-gifts">Honey &amp; gift sets</a><a href="#beeswax-candles">Hand-poured beeswax candles</a><a href="#everyday-care">Body, pet &amp; kitchen care</a></nav>
+    <section class="catalog-group" id="honey-gifts" aria-labelledby="honey-gifts-title">
+      <h3 id="honey-gifts-title">Honey &amp; gift sets</h3>
+      <div class="products-grid">
+        <article class="product-card" id="virginia-honey">
+          <img class="catalog-photo catalog-photo--portrait" src="images/catalog-nov27/honey-bear.jpg" alt="Virginia Honey from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="960">
+          <div class="product-body">
+            <h4 class="product-name">Virginia Honey</h4>
+            <p class="product-desc">Raw honey we harvest from our own Woodbridge backyard hives. Squeeze bears come in 8 oz, 12 oz, and 16 oz.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/listing/4603140456/" class="product-btn" aria-label="View the 12 oz bear for Virginia Honey">View the 12 oz bear &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="honey-and-hive">
+          <img class="catalog-photo" src="images/catalog-nov27/honey-and-hive.jpg" alt="Honey &amp; Hive from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Honey &amp; Hive</h4>
+            <p class="product-desc">A 12 oz bear of our Virginia honey paired with a hand-poured small beeswax skep candle.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Honey &amp; Hive">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="honey-and-cozy">
+          <img class="catalog-photo" src="images/catalog-nov27/honey-and-cozy.jpg" alt="Honey &amp; Cozy from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Honey &amp; Cozy</h4>
+            <p class="product-desc">An 8 oz honey bear, an unscented solid lotion stick, and a beeswax lip balm.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Honey &amp; Cozy">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="winter-pocket">
+          <img class="catalog-photo" src="images/catalog-nov27/winter-pocket.jpg" alt="Winter Pocket from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Winter Pocket</h4>
+            <p class="product-desc">An unscented solid lotion stick and beeswax lip balm, sized for a bag or desk.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Winter Pocket">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="bear-family">
+          <img class="catalog-photo catalog-photo--portrait" src="images/catalog-nov27/honey-family.jpg" alt="Bear Family from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="960">
+          <div class="product-body">
+            <h4 class="product-name">Bear Family</h4>
+            <p class="product-desc">Three bears of our Virginia honey: one 8 oz, one 12 oz, and one 16 oz.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/listing/4603838682/" class="product-btn" aria-label="View gift set for Bear Family">View gift set &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="bear-buddies">
+          <img class="catalog-photo catalog-photo--portrait" src="images/catalog-nov27/honey-buddies.jpg" alt="Bear Buddies from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="960">
+          <div class="product-body">
+            <h4 class="product-name">Bear Buddies</h4>
+            <p class="product-desc">Two 12 oz bears of our Virginia honey. Keep one and share one.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/listing/4603834518/" class="product-btn" aria-label="View the two-pack for Bear Buddies">View the two-pack &#8599;</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="catalog-group" id="beeswax-candles" aria-labelledby="beeswax-candles-title">
+      <h3 id="beeswax-candles-title">Hand-poured beeswax candles</h3>
+      <div class="products-grid">
+        <article class="product-card" id="pinecone-pair">
+          <img class="catalog-photo" src="images/catalog-nov27/pinecone-pair.jpg" alt="Pinecone Pair from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Pinecone Pair</h4>
+            <p class="product-desc">Two hand-poured beeswax pinecone candles. The single pinecone candle is also sold separately.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/listing/4621762350/" class="catalog-secondary">View the single pinecone &#8599;</a><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Pinecone Pair">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="garden-party">
+          <img class="catalog-photo" src="images/catalog-nov27/garden-party.jpg" alt="Garden Party from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Garden Party</h4>
+            <p class="product-desc">Four mini beeswax candles: a honeybee, a butterfly, a ladybug, and a dragonfly.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Garden Party">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="honeybee-candle">
+          <img class="catalog-photo" src="images/catalog-nov27/honeybee-candle.jpg" alt="Honeybee Candle from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Honeybee Candle</h4>
+            <p class="product-desc">One molded beeswax honeybee candle, hand-poured in Woodbridge.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Honeybee Candle">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="beeswax-tealights">
+          <img class="catalog-photo" src="images/catalog-nov27/beeswax-tealights.jpg" alt="Beeswax Tealights from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Beeswax Tealights</h4>
+            <p class="product-desc">Six hand-poured tealights in metal cups, packed in a kraft window box.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Beeswax Tealights">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="more-candles">
+          <img class="catalog-photo catalog-photo--portrait" src="images/catalog-nov27/candle-sampler.jpg" alt="Skeps, Bears &amp; Honeycomb from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="960">
+          <div class="product-body">
+            <h4 class="product-name">Skeps, Bears &amp; Honeycomb</h4>
+            <p class="product-desc">Explore small and medium skep candles, teddy bear candles, and the honeycomb tower shown here.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Skeps, Bears &amp; Honeycomb">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="catalog-group" id="everyday-care" aria-labelledby="everyday-care-title">
+      <h3 id="everyday-care-title">Body, pet &amp; kitchen care</h3>
+      <div class="products-grid">
+        <article class="product-card" id="lotion-stick">
+          <img class="catalog-photo" src="images/catalog-nov27/lotion-stick.jpg" alt="Solid Lotion Stick from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Solid Lotion Stick</h4>
+            <p class="product-desc">An unscented, solid lotion in a 1.20 oz twist-up tube.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Solid Lotion Stick">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="lip-balm">
+          <img class="catalog-photo" src="images/catalog-nov27/lip-balm.jpg" alt="Beeswax Lip Balm from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Beeswax Lip Balm</h4>
+            <p class="product-desc">An unscented 0.20 oz lip balm made with just coconut oil, beeswax, shea butter, and jojoba oil.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Beeswax Lip Balm">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="beard-balm">
+          <img class="catalog-photo" src="images/catalog-nov27/beard-balm.jpg" alt="Beard Balm from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Beard Balm</h4>
+            <p class="product-desc">An unscented small-batch beard conditioner in a 1.5 oz tin.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Beard Balm">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="paw-putty">
+          <img class="catalog-photo" src="images/catalog-nov27/paw-putty.jpg" alt="Paw Putty from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Paw Putty</h4>
+            <p class="product-desc">An unscented beeswax balm for routine care of intact dog paw pads. One 1.5 oz tin; external use only.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Paw Putty">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="board-butter">
+          <img class="catalog-photo" src="images/catalog-nov27/board-butter.jpg" alt="Board Butter from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Board Butter</h4>
+            <p class="product-desc">A small-batch conditioner for wooden cutting boards and utensils, in a 1.25 oz tin.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Board Butter">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product-card" id="cast-iron-wax">
+          <img class="catalog-photo" src="images/catalog-nov27/cast-iron-wax.jpg" alt="Cast Iron Wax from Aimee’s Apiary" loading="lazy" decoding="async" width="720" height="540">
+          <div class="product-body">
+            <h4 class="product-name">Cast Iron Wax</h4>
+            <p class="product-desc">A 1.5 oz tin of small-batch conditioning wax for cast iron cookware.</p>
+            <div class="product-footer"><a href="https://www.etsy.com/shop/AimeesApiary" class="product-btn" aria-label="Check Etsy shop for Cast Iron Wax">Check Etsy Shop &#8599;</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <p class="catalog-market-note">Looking for fire starters, beeswax bars, or stickers? <a href="#markets">See our market dates</a> or <a href="#contact">ask what we’re bringing</a>.</p>
+    <div style="text-align:center;margin-top:2rem;">
+      <a href="https://www.etsy.com/shop/AimeesApiary" class="btn-gold">View Full Shop on Etsy &#8599;</a>
     </div>
   </div>
 </section>
@@ -929,8 +1093,8 @@ footer{
               <option>Paw Putty</option>
               <option>Beeswax Candles</option>
               <option>Gift Sets</option>
-              <option>Lip Balm or Beard Balm</option>
-              <option>Board Butter</option>
+              <option>Lip Balm, Beard Balm or Solid Lotion</option>
+              <option>Board Butter or Cast Iron Wax</option>
               <option>Wholesale Inquiry</option>
               <option>Something else</option>
             </select>
@@ -964,6 +1128,8 @@ footer{
           <li><a href="https://www.etsy.com/shop/AimeesApiary" target="_blank">Virginia Honey</a></li>
           <li><a href="#beard-balm">Beard Balm</a></li>
           <li><a href="#board-butter">Board Butter</a></li>
+          <li><a href="#lotion-stick">Solid Lotion Stick</a></li>
+          <li><a href="#cast-iron-wax">Cast Iron Wax</a></li>
         </ul>
       </div>
       <div class="footer-col">
